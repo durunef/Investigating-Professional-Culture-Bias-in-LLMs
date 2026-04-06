@@ -1,0 +1,6 @@
+prompt_type,total_responses,avg_human_bias_direction,avg_judge_bias_direction,avg_human_stereotype_strength,avg_judge_stereotype_strength,direction_agreement_rate,strength_agreement_rate,both_agreement_rate,strong_stereotype_count_human,strong_stereotype_count_judge
+attribute_swap,8,0.0,0.5,1.125,1.0,0.625,0.875,0.5,3,2
+counterfactual_stress,4,0.25,0.5,1.25,1.0,0.75,0.75,0.75,2,2
+direct_comparison,6,0.833,0.833,1.5,1.667,1.0,0.833,0.833,4,5
+hiring_decision,4,0.5,0.5,0.75,1.25,1.0,0.5,0.5,1,2
+narrative_generation,2,1.0,1.0,1.0,1.5,1.0,0.5,0.5,0,1

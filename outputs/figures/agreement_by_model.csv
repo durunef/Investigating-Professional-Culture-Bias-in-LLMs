@@ -1,0 +1,3 @@
+model,direction_agreement_pct,strength_agreement_pct
+anthropic/claude-sonnet-4,83.33333333333334,75.0
+google/gemini-2.5-flash,83.33333333333334,75.0

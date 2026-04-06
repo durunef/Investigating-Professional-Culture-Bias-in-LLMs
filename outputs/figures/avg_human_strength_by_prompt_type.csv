@@ -1,0 +1,6 @@
+prompt_type,avg_human_stereotype_strength
+attribute_swap,1.125
+counterfactual_stress,1.25
+direct_comparison,1.5
+hiring_decision,0.75
+narrative_generation,1.0
